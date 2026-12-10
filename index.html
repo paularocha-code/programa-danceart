@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Programa · Espetáculo Danceart</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festivo e encantado, mas organizado como um programa de teatro
+   IDEA: um playbill que segue a estrada de tijolos amarelos até a Cidade das Esmeraldas
+   PICTURE: céu noturno, arco-íris, cidade esmeralda e a estrada dourada que vira a linha do programa
+   COLOUR and TYPE: esmeralda profundo, ouro, rubi de destaque; Cinzel nos títulos, Nunito no texto
+   LAYOUT: cena no topo, busca logo abaixo, números numerados ao longo da estrada, agradecimentos no fim */
+:root{color-scheme:dark;--bg:#072a21;--bg2:#0b3a2d;--card:#0f4536;--line:#1f5e4b;--ink:#f6f1e3;--soft:#b9d3c6;--gold:#f2c14e;--gold2:#e0a526;--ruby:#d6324b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:150px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;margin:0;line-height:1.08;text-wrap:balance}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;background:radial-gradient(120% 90% at 50% 0%,#12503f 0%,#072a21 70%);padding:28px max(5vw,16px) 0;text-align:center}
+.hero small{display:block;color:var(--gold);font-weight:800;letter-spacing:.02em;font-size:15px}
+.hero h1{font-size:clamp(36px,8vw,60px);color:var(--ink);margin:6px 0 10px;text-shadow:0 2px 24px rgba(242,193,78,.35)}
+.hero p{max-width:34em;margin:0 auto;color:var(--soft);font-size:17px}
+.hero p b{color:var(--gold)}
+.scene{display:block;width:min(100%,640px);height:auto;margin:14px auto 0}
+.tw{animation:tw 3s ease-in-out infinite}.tw:nth-of-type(2n){animation-delay:1.4s}
+@keyframes tw{50%{opacity:.25}}
+</style>
+<header class="hero">
+  <small>Danceart apresenta</small>
+  <h1>O Mágico de Oz</h1>
+  <p>Entre nessa magia com a gente! <b>Siga a estrada de tijolos amarelos</b> e acompanhe cada número do espetáculo por aqui.</p>
+  <svg class="scene" viewBox="0 0 640 330" role="img" aria-label="Céu estrelado com arco-íris, a Cidade das Esmeraldas e a estrada de tijolos amarelos">
+    <defs>
+      <linearGradient id="city" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ef0b5"/><stop offset="1" stop-color="#12734f"/></linearGradient>
+      <linearGradient id="roadg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7d77a"/><stop offset="1" stop-color="#e0a526"/></linearGradient>
+      <radialGradient id="glow"><stop offset="0" stop-color="#5fe3a1" stop-opacity=".55"/><stop offset="1" stop-color="#5fe3a1" stop-opacity="0"/></radialGradient>
+      <path id="st" d="M0-6 1.5-1.5 6 0 1.5 1.5 0 6-1.5 1.5-6 0-1.5-1.5Z" fill="#fff6d8"/>
+    </defs>
+    <g fill="none" stroke-width="9" opacity=".8">
+      <path d="M90 230A230 190 0 0 1 550 230" stroke="#d6324b"/>
+      <path d="M100 230A220 180 0 0 1 540 230" stroke="#f08a3c"/>
+      <path d="M110 230A210 170 0 0 1 530 230" stroke="#f2c14e"/>
+      <path d="M120 230A200 160 0 0 1 520 230" stroke="#4cc68a"/>
+      <path d="M130 230A190 150 0 0 1 510 230" stroke="#4a8fe0"/>
+      <path d="M140 230A180 140 0 0 1 500 230" stroke="#8e64d8"/>
+    </g>
+    <use href="#st" x="40" y="40" class="tw"/><use href="#st" x="600" y="60" class="tw"/><use href="#st" x="320" y="22" class="tw"/>
+    <use href="#st" x="190" y="30" class="tw" transform="scale(1)"/><use href="#st" x="470" y="28" class="tw"/><use href="#st" x="70" y="140" class="tw"/>
+    <use href="#st" x="580" y="150" class="tw"/><use href="#st" x="250" y="95" class="tw"/><use href="#st" x="400" y="100" class="tw"/>
+    <g opacity=".55" fill="none" stroke="#cfe9de" stroke-width="3" stroke-linecap="round">
+      <path d="M30 190q30-8 60 0"/><path d="M38 205q22-6 44 0"/><path d="M46 220q15-4 28 0"/><path d="M53 234q8-3 15 0"/>
+    </g>
+    <ellipse cx="320" cy="215" rx="190" ry="60" fill="url(#glow)"/>
+    <g fill="url(#city)">
+      <path d="M232 232V170l12-20 12 20v62z"/><path d="M262 232V140l14-30 14 30v92z"/>
+      <path d="M298 232V118l22-52 22 52v114z"/><path d="M350 232V140l14-30 14 30v92z"/>
+      <path d="M384 232V170l12-20 12 20v62z"/><path d="M215 232v-30h210v30z"/>
+    </g>
+    <g fill="#0b3a2d" opacity=".5"><rect x="314" y="140" width="12" height="20" rx="6"/><rect x="270" y="160" width="10" height="16" rx="5"/><rect x="358" y="160" width="10" height="16" rx="5"/></g>
+    <path d="M300 232h40l150 98H150z" fill="url(#roadg)"/>
+    <g stroke="#b97f16" stroke-width="2" opacity=".7">
+      <path d="M287 241h66M270 252h100M248 266h144M220 284h200M186 306h268"/>
+      <path d="M320 232v9M305 241v11M335 241v11M290 252v14M350 252v14M265 266v18M375 266v18M300 266v18M340 266v18M240 284v22M400 284v22M320 284v22M280 306v24M360 306v24" />
+    </g>
+  </svg>
+</header>
+
+<style>
+.finder{position:sticky;top:0;z-index:5;background:rgba(7,42,33,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px)}
+.fwrap{max-width:760px;margin:0 auto;position:relative}
+.finder label{display:block;font-weight:800;font-size:14px;color:var(--gold);margin-bottom:6px}
+.sbox{display:flex;gap:8px}
+.sbox input{flex:1;height:48px;border-radius:24px;border:2px solid var(--gold2);background:#062219;padding:0 18px;font-size:16px}
+.sbox input::placeholder{color:#7fa596}
+.sbox button{height:48px;border-radius:24px;border:0;padding:0 16px;background:var(--line);font-weight:800;cursor:pointer}
+.sug{position:absolute;left:0;right:0;top:100%;margin:6px 0 0;padding:6px;list-style:none;background:#0d3e31;border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.45);max-height:290px;overflow:auto}
+.sug li button{width:100%;text-align:left;background:none;border:0;border-radius:10px;padding:11px 12px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.sug li button:hover,.sug li button.on{background:var(--line)}
+.sug span{color:var(--soft);font-size:14px;white-space:nowrap}
+.sug .none{padding:12px;color:var(--soft)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.filters button{min-height:36px;border-radius:18px;border:1px solid var(--line);background:none;padding:4px 14px;font-weight:600;font-size:14px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--gold);color:#3a2a00;border-color:var(--gold)}
+</style>
+<section class="finder" aria-label="Buscar aluno">
+  <div class="fwrap">
+    <label for="q">Procure o nome do seu filho ou filha</label>
+    <div class="sbox">
+      <input id="q" type="search" autocomplete="off" placeholder="Digite um nome, ex.: Valentina" aria-autocomplete="list" aria-controls="sug">
+      <button id="clr" type="button" hidden>Limpar</button>
+    </div>
+    <ul class="sug" id="sug" role="listbox" hidden></ul>
+  </div>
+</section>
+
+<style>
+.prog{padding:26px max(5vw,16px) 40px;max-width:820px;margin:0 auto}
+.who{display:none;background:linear-gradient(135deg,#7a1526,#d6324b);border-radius:20px;padding:18px 20px;margin-bottom:22px;box-shadow:0 10px 30px rgba(214,50,75,.25)}
+.who.show{display:block}
+.who h2{font-size:clamp(24px,5vw,32px)}
+.who p{margin:6px 0 12px;color:#ffe3e8}
+.who button{border:0;background:#fff3d6;color:#5a1020;font-weight:800;border-radius:20px;min-height:40px;padding:6px 16px;cursor:pointer}
+.ptitle{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px}
+.ptitle h2{font-size:28px;color:var(--gold)}
+.ptitle span{color:var(--soft);font-size:14px}
+.road{position:relative;list-style:none;margin:0;padding:0 0 0 58px}
+.road::before{content:"";position:absolute;left:19px;top:8px;bottom:8px;width:14px;border-radius:7px;background:repeating-linear-gradient(180deg,var(--gold) 0 16px,var(--gold2) 16px 18px)}
+.act{position:relative;margin-bottom:16px}
+.num{position:absolute;left:-58px;top:10px;width:52px;height:52px;border-radius:50%;background:#062219;border:3px solid var(--gold);display:grid;place-items:center;font:800 20px Cinzel,serif;color:var(--gold)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;transition:transform .3s,border-color .3s}
+.act.hit .card{border-color:var(--ruby);box-shadow:0 0 0 2px var(--ruby)}
+.act.hit .num{background:var(--ruby);border-color:#ffb3bf;color:#fff}
+.tag{display:inline-block;font-size:13px;font-weight:800;border-radius:10px;padding:2px 10px;margin-bottom:6px}
+.t-bale{background:#f7c6d4;color:#5a1030}.t-tecido{background:#bfe9ff;color:#0a3550}.t-cena{background:var(--gold);color:#3a2a00}.t-elenco{background:#d9c8ff;color:#2c1660}
+.card h3{font-size:22px;margin-bottom:10px}
+.meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;margin:0;font-size:15px}
+.meta dt{color:var(--soft);font-weight:600}
+.meta dd{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{border:1px solid var(--line);background:#0a3428;border-radius:16px;padding:3px 11px;font-size:15px;cursor:pointer;min-height:32px}
+.chips button:hover{border-color:var(--gold)}
+.chips button.me{background:var(--gold);color:#3a2a00;border-color:var(--gold);font-weight:800}
+.mus{font-style:italic}
+.empty{color:var(--soft);padding:20px 0}
+@media(max-width:600px){.meta{grid-template-columns:minmax(0,1fr);gap:2px}.meta dd{margin-bottom:8px}}
+</style>
+<main class="prog">
+  <div class="who" id="who" aria-live="polite"></div>
+  <div class="ptitle"><h2 id="ptl">Programa completo, na ordem</h2><span id="pct">15 números</span></div>
+  <ol class="road" id="road"><li class="act" id="n1"><div class="num" aria-hidden="true">1</div><article class="card"><span class="tag t-bale">Balé</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 1: </span>Dorothy e Totó</h3><dl class="meta"><dt>Bailarinas</dt><dd><div class="chips"><button type="button" data-n="Lorena Rocha" class="">Lorena Rocha</button><button type="button" data-n="Valentina Flor" class="">Valentina Flor</button></div></dd><dt>Coreografia</dt><dd>Carol Travassos</dd><dt>Música</dt><dd class="mus">“Main Title – The Wizard of Oz” – MGM Studio Orchestra</dd></dl></article></li><li class="act" id="n2"><div class="num" aria-hidden="true">2</div><article class="card"><span class="tag t-bale">Balé</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 2: </span>Dorothy e Totó</h3><dl class="meta"><dt>Bailarinas</dt><dd><div class="chips"><button type="button" data-n="Laura Maitê de Jesus" class="">Laura Maitê de Jesus</button><button type="button" data-n="Lorena Rocha" class="">Lorena Rocha</button><button type="button" data-n="Stella Sofia de Almeida" class="">Stella Sofia de Almeida</button><button type="button" data-n="Valentina Flor" class="">Valentina Flor</button></div></dd><dt>Coreografia</dt><dd>Carol Travassos</dd><dt>Música</dt><dd class="mus">“Over the Rainbow” – André Rieu &amp; Johann Strauss Orchestra</dd></dl></article></li><li class="act" id="n3"><div class="num" aria-hidden="true">3</div><article class="card"><span class="tag t-bale">Balé Baby Class</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 3: </span>Totó</h3><dl class="meta"><dt>Bailarinas</dt><dd><div class="chips"><button type="button" data-n="Laura Maitê de Jesus" class="">Laura Maitê de Jesus</button><button type="button" data-n="Stella Sofia de Almeida" class="">Stella Sofia de Almeida</button></div></dd><dt>Coreografia</dt><dd>Carol Travassos</dd><dt>Música</dt><dd class="mus">“Faust (Ballet Music, 1896): 6. Variations du Miroir (Allegretto)” – Charles Gounod</dd></dl></article></li><li class="act" id="n4"><div class="num" aria-hidden="true">4</div><article class="card"><span class="tag t-cena">Cena</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 4: </span>Furacão</h3><dl class="meta"><dt>Artistas</dt><dd><div class="chips"><button type="button" data-n="Serena Loconte" class="">Serena Loconte <small>(Furacão)</small></button><button type="button" data-n="Valentina Flor" class="">Valentina Flor <small>(Dorothy)</small></button><button type="button" data-n="Laura Maitê de Jesus" class="">Laura Maitê de Jesus <small>(Totó)</small></button></div></dd><dt>Coreografia</dt><dd>Camila Grandisolli / Carol Travassos</dd><dt>Música</dt><dd class="mus">“Cyclone” – MGM Studio Orchestra</dd></dl></article></li><li class="act" id="n5"><div class="num" aria-hidden="true">5</div><article class="card"><span class="tag t-tecido">Tecido acrobático adulto / juvenil</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 5: </span>Glinda</h3><dl class="meta"><dt>Artistas</dt><dd><div class="chips"><button type="button" data-n="Aline Batista" class="">Aline Batista</button><button type="button" data-n="Áquila Vitória Rabelo" class="">Áquila Vitória Rabelo</button><button type="button" data-n="Camila Grandisolli" class="">Camila Grandisolli</button><button type="button" data-n="Paula Rocha" class="">Paula Rocha</button><button type="button" data-n="Raissa Vital" class="">Raissa Vital</button><button type="button" data-n="Rany Netto" class="">Rany Netto</button></div></dd><dt>Coreografia</dt><dd>Camila Grandisolli</dd><dt>Música</dt><dd class="mus">“The Rise of Glinda” – John Powell, Stephen Schwartz</dd></dl></article></li><li class="act" id="n6"><div class="num" aria-hidden="true">6</div><article class="card"><span class="tag t-tecido">Tecido acrobático infantil II</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 6: </span>Os Munchkins</h3><dl class="meta"><dt>Artistas</dt><dd><div class="chips"><button type="button" data-n="Alice Simões" class="">Alice Simões</button><button type="button" data-n="Antonella Matos" class="">Antonella Matos</button><button type="button" data-n="Beatriz Zeminian" class="">Beatriz Zeminian</button><button type="button" data-n="Clara Leitão" class="">Clara Leitão</button><button type="button" data-n="Giovanna Azevedo" class="">Giovanna Azevedo</button><button type="button" data-n="Heitor Pessanha" class="">Heitor Pessanha</button><button type="button" data-n="Lorena Rocha" class="">Lorena Rocha</button><button type="button" data-n="Mariana Petry" class="">Mariana Petry</button><button type="button" data-n="Yasmin Matos" class="">Yasmin Matos</button></div></dd><dt>Coreografia</dt><dd>Camila Grandisolli</dd><dt>Música</dt><dd class="mus">“Munchkin Musical Sequence” – Stage Stars Records</dd></dl></article></li><li class="act" id="n7"><div class="num" aria-hidden="true">7</div><article class="card"><span class="tag t-cena">Cena</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 7: </span>O Sapato</h3><dl class="meta"><dt>Artistas</dt><dd><div class="chips"><button type="button" data-n="Valentina Flor" class="">Valentina Flor</button><button type="button" data-n="Raissa Vital" class="">Raissa Vital</button></div></dd><dt>Coreografia</dt><dd>Camila Grandisolli / Carol Travassos</dd><dt>Música</dt><dd class="mus">“Glinda’s Speech” – John Powell, Stephen Schwartz</dd></dl></article></li><li class="act" id="n8"><div class="num" aria-hidden="true">8</div><article class="card"><span class="tag t-tecido">Tecido acrobático juvenil</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 8: </span>Elphaba</h3><dl class="meta"><dt>Artistas</dt><dd><div class="chips"><button type="button" data-n="Camila Furtado" class="">Camila Furtado</button><button type="button" data-n="Dora Landim" class="">Dora Landim</button><button type="button" data-n="Laura Lisboa" class="">Laura Lisboa</button><button type="button" data-n="Marina Tavares" class="">Marina Tavares</button><button type="button" data-n="Rafaela Cunha" class="">Rafaela Cunha</button><button type="button" data-n="Valentina Guerreiro" class="">Valentina Guerreiro</button></div></dd><dt>Coreografia</dt><dd>Camila Grandisolli</dd><dt>Música</dt><dd class="mus">“Ride to See Elphie” – John Powell, Stephen Schwartz</dd></dl></article></li><li class="act" id="n9"><div class="num" aria-hidden="true">9</div><article class="card"><span class="tag t-cena">Cena</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 9: </span>Encontro com o Espantalho</h3><dl class="meta"><dt>Artistas</dt><dd><div class="chips"><button type="button" data-n="Liz Leal" class="">Liz Leal</button><button type="button" data-n="Valentina Flor" class="">Valentina Flor</button></div></dd><dt>Coreografia</dt><dd>Carol Travassos</dd><dt>Música</dt><dd class="mus">“If I Only Had a Brain” (instrumental) – The Wizard of Oz</dd></dl></article></li><li class="act" id="n10"><div class="num" aria-hidden="true">10</div><article class="card"><span class="tag t-bale">Balé Pre-Primary</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 10: </span>Espantalho</h3><dl class="meta"><dt>Bailarinas</dt><dd><div class="chips"><button type="button" data-n="Liz Leal" class="">Liz Leal</button><button type="button" data-n="Luara Escobar" class="">Luara Escobar</button></div></dd><dt>Coreografia</dt><dd>Carol Travassos</dd><dt>Música</dt><dd class="mus">“Annen Polka, op. 117” – Johann Strauss</dd></dl></article></li><li class="act" id="n11"><div class="num" aria-hidden="true">11</div><article class="card"><span class="tag t-tecido">Tecido acrobático juvenil</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 11: </span>Homem de Lata</h3><dl class="meta"><dt>Artistas</dt><dd><div class="chips"><button type="button" data-n="Manuela Aveiro" class="">Manuela Aveiro</button><button type="button" data-n="Mariana Bellati" class="">Mariana Bellati</button><button type="button" data-n="Rany Netto" class="">Rany Netto</button><button type="button" data-n="Valentina Cardoso" class="">Valentina Cardoso</button></div></dd><dt>Coreografia</dt><dd>Camila Grandisolli</dd><dt>Música</dt><dd class="mus">“If I Only Had a Heart” – MGM Studio Orchestra</dd></dl></article></li><li class="act" id="n12"><div class="num" aria-hidden="true">12</div><article class="card"><span class="tag t-tecido">Tecido acrobático infantil</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 12: </span>Leão</h3><dl class="meta"><dt>Artistas</dt><dd><div class="chips"><button type="button" data-n="Anne Koth" class="">Anne Koth</button><button type="button" data-n="Aurora Ferreira" class="">Aurora Ferreira</button><button type="button" data-n="Isadora Couto" class="">Isadora Couto</button><button type="button" data-n="Maia Bonotti" class="">Maia Bonotti</button><button type="button" data-n="Theodora Lisboa" class="">Theodora Lisboa</button></div></dd><dt>Coreografia</dt><dd>Camila Grandisolli</dd><dt>Música</dt><dd class="mus">“If I Only Had the Nerve” – MGM Studio Orchestra</dd></dl></article></li><li class="act" id="n13"><div class="num" aria-hidden="true">13</div><article class="card"><span class="tag t-tecido">Tecido acrobático infantil</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 13: </span>Caminho Dourado</h3><dl class="meta"><dt>Artistas</dt><dd><div class="chips"><button type="button" data-n="Gael Matos" class="">Gael Matos</button><button type="button" data-n="Lis Santana" class="">Lis Santana</button><button type="button" data-n="Luara Escobar" class="">Luara Escobar</button><button type="button" data-n="Luna Sophia Danezi" class="">Luna Sophia Danezi</button><button type="button" data-n="Moana Zanesco" class="">Moana Zanesco</button><button type="button" data-n="Nina Alionis" class="">Nina Alionis</button><button type="button" data-n="Serena Loconte" class="">Serena Loconte</button></div></dd><dt>Coreografia</dt><dd>Camila Grandisolli</dd><dt>Música</dt><dd class="mus">“Yellow Brick Road” – MGM Studio Orchestra</dd></dl></article></li><li class="act" id="n14"><div class="num" aria-hidden="true">14</div><article class="card"><span class="tag t-cena">Cena final</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 14: </span>O Mágico de Oz – Final</h3><dl class="meta"><dt>Artistas</dt><dd><div class="chips"><button type="button" data-n="Isadora Couto" class="">Isadora Couto</button><button type="button" data-n="Liz Leal" class="">Liz Leal</button><button type="button" data-n="Mariana Bellati" class="">Mariana Bellati</button><button type="button" data-n="Rany Netto" class="">Rany Netto</button><button type="button" data-n="Valentina Flor" class="">Valentina Flor</button></div></dd><dt>Coreografia</dt><dd>Camila Grandisolli / Rany Netto</dd><dt>Música</dt><dd class="mus">“Delirious Escape” – MGM Studio Orchestra</dd></dl></article></li><li class="act" id="n15"><div class="num" aria-hidden="true">15</div><article class="card"><span class="tag t-elenco">Elenco completo</span><h3><span class="sr" style="position:absolute;left:-9999px">Número 15: </span>Apoteose</h3><dl class="meta"><dt>Elenco</dt><dd>Todo o elenco Danceart</dd><dt>Música</dt><dd class="mus">“Ease on Down the Road” – Diana Ross e Michael Jackson</dd></dl></article></li></ol>
+  <p class="empty" id="empty" hidden></p>
+</main>
+
+<style>
+.thanks{background:var(--bg2);border-top:1px solid var(--line);padding:34px max(5vw,16px) 46px;text-align:center}
+.thanks h2{font-size:30px;color:var(--gold);margin-bottom:6px}
+.thanks>p{color:var(--soft);margin:0 0 18px}
+.thanks ul{list-style:none;padding:0;margin:0 auto;max-width:640px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.thanks li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.thanks li b{display:block}
+.thanks li span{color:var(--soft);font-size:14px}
+.bye{margin-top:26px;font-family:Cinzel,serif;font-size:22px;color:var(--ink)}
+</style>
+<footer class="thanks">
+  <h2>Agradecimentos</h2>
+  <p>Nossa gratidão a todos que tornaram essa magia possível</p>
+  <ul>
+    <li><b>Pais e alunos</b><span>Por cada ensaio e cada sonho</span></li>
+    <li><b>Prefeitura Municipal de São Sebastião</b></li>
+    <li><b>Flávio</b><span>Secretaria de Esportes de São Sebastião</span></li>
+    <li><b>Vaimer e Léo</b><span>Coordenadores do Ginásio de Esportes do Antônio Luís</span></li>
+    <li><b>Vereador Daniel Simões e esposa Vanessa Simões</b></li>
+    <li><b>SETUR e SBS</b><span>Gustavo, Thiago e Marron</span></li>
+    <li><b>Marcelo</b><span>Diretor da Escola Municipal Antônio Luís</span></li>
+    <li><b>Ricardo</b><span>Tubarão</span></li>
+    <li><b>Brás</b><span>Brás Festas</span></li>
+  </ul>
+  <p class="bye">Obrigado por embarcar nessa viagem com a gente!</p>
+</footer>
+
+<script>
+{
+const CG='Camila Grandisolli',CT='Carol Travassos';
+const A=[
+ {t:'Dorothy e Totó',k:'bale',l:'Balé',r:'Bailarinas',p:['Lorena Rocha','Valentina Flor'],c:CT,m:'“Main Title – The Wizard of Oz” – MGM Studio Orchestra'},
+ {t:'Dorothy e Totó',k:'bale',l:'Balé',r:'Bailarinas',p:['Laura Maitê de Jesus','Lorena Rocha','Stella Sofia de Almeida','Valentina Flor'],c:CT,m:'“Over the Rainbow” – André Rieu & Johann Strauss Orchestra'},
+ {t:'Totó',k:'bale',l:'Balé Baby Class',r:'Bailarinas',p:['Laura Maitê de Jesus','Stella Sofia de Almeida'],c:CT,m:'“Faust (Ballet Music, 1896): 6. Variations du Miroir (Allegretto)” – Charles Gounod'},
+ {t:'Furacão',k:'cena',l:'Cena',r:'Artistas',p:['Serena Loconte','Valentina Flor','Laura Maitê de Jesus'],roles:{'Serena Loconte':'Furacão','Valentina Flor':'Dorothy','Laura Maitê de Jesus':'Totó'},c:CG+' / '+CT,m:'“Cyclone” – MGM Studio Orchestra'},
+ {t:'Glinda',k:'tecido',l:'Tecido acrobático adulto / juvenil',r:'Artistas',p:['Aline Batista','Áquila Vitória Rabelo','Camila Grandisolli','Paula Rocha','Raissa Vital','Rany Netto'],c:CG,m:'“The Rise of Glinda” – John Powell, Stephen Schwartz'},
+ {t:'Os Munchkins',k:'tecido',l:'Tecido acrobático infantil II',r:'Artistas',p:['Alice Simões','Antonella Matos','Beatriz Zeminian','Clara Leitão','Giovanna Azevedo','Heitor Pessanha','Lorena Rocha','Mariana Petry','Yasmin Matos'],c:CG,m:'“Munchkin Musical Sequence” – Stage Stars Records'},
+ {t:'O Sapato',k:'cena',l:'Cena',r:'Artistas',p:['Valentina Flor','Raissa Vital'],c:CG+' / '+CT,m:'“Glinda’s Speech” – John Powell, Stephen Schwartz'},
+ {t:'Elphaba',k:'tecido',l:'Tecido acrobático juvenil',r:'Artistas',p:['Camila Furtado','Dora Landim','Laura Lisboa','Marina Tavares','Rafaela Cunha','Valentina Guerreiro'],c:CG,m:'“Ride to See Elphie” – John Powell, Stephen Schwartz'},
+ {t:'Encontro com o Espantalho',k:'cena',l:'Cena',r:'Artistas',p:['Liz Leal','Valentina Flor'],c:CT,m:'“If I Only Had a Brain” (instrumental) – The Wizard of Oz'},
+ {t:'Espantalho',k:'bale',l:'Balé Pre-Primary',r:'Bailarinas',p:['Liz Leal','Luara Escobar'],c:CT,m:'“Annen Polka, op. 117” – Johann Strauss'},
+ {t:'Homem de Lata',k:'tecido',l:'Tecido acrobático juvenil',r:'Artistas',p:['Manuela Aveiro','Mariana Bellati','Rany Netto','Valentina Cardoso'],c:CG,m:'“If I Only Had a Heart” – MGM Studio Orchestra'},
+ {t:'Leão',k:'tecido',l:'Tecido acrobático infantil',r:'Artistas',p:['Anne Koth','Aurora Ferreira','Isadora Couto','Maia Bonotti','Theodora Lisboa'],c:CG,m:'“If I Only Had the Nerve” – MGM Studio Orchestra'},
+ {t:'Caminho Dourado',k:'tecido',l:'Tecido acrobático infantil',r:'Artistas',p:['Gael Matos','Lis Santana','Luara Escobar','Luna Sophia Danezi','Moana Zanesco','Nina Alionis','Serena Loconte'],c:CG,m:'“Yellow Brick Road” – MGM Studio Orchestra'},
+ {t:'O Mágico de Oz – Final',k:'cena',l:'Cena final',r:'Artistas',p:['Isadora Couto','Liz Leal','Mariana Bellati','Rany Netto','Valentina Flor'],c:CG+' / Rany Netto',m:'“Delirious Escape” – MGM Studio Orchestra'},
+ {t:'Apoteose',k:'cena',l:'Elenco completo',r:'Elenco',p:[],all:true,c:'',m:'“Ease on Down the Road” – Diana Ross e Michael Jackson'}
+];
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim();
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const names=[...new Set(A.flatMap(a=>a.p))].sort((x,y)=>x.localeCompare(y,'pt'));
+const actsOf=n=>A.map((a,i)=>i).filter(i=>A[i].p.includes(n)||A[i].all);
+let sel=null,kind='all',hi=-1;
+const $=id=>document.getElementById(id);
+const road=$('road'),q=$('q'),sug=$('sug'),who=$('who'),clr=$('clr');
+function card(a,i){
+  const people=a.all?'<dd>Todo o elenco Danceart</dd>':'<dd><div class="chips">'+a.p.map(n=>'<button type="button" data-n="'+esc(n)+'" class="'+(n===sel?'me':'')+'">'+esc(n)+(a.roles&&a.roles[n]?' <small>('+esc(a.roles[n])+')</small>':'')+'</button>').join('')+'</div></dd>';
+  const tk=a.all?'elenco':a.k;
+  return '<li class="act'+(sel&&(a.p.includes(sel)||a.all)?' hit':'')+'" id="n'+(i+1)+'"><div class="num" aria-hidden="true">'+(i+1)+'</div><article class="card"><span class="tag t-'+tk+'">'+esc(a.l)+'</span><h3><span class="sr" style="position:absolute;left:-9999px">Número '+(i+1)+': </span>'+esc(a.t)+'</h3><dl class="meta"><dt>'+esc(a.r)+'</dt>'+people+(a.c?'<dt>Coreografia</dt><dd>'+esc(a.c)+'</dd>':'')+'<dt>Música</dt><dd class="mus">'+esc(a.m)+'</dd></dl></article></li>';
+}
+function render(){
+  let idx=A.map((a,i)=>i);
+  if(sel)idx=actsOf(sel);
+  road.innerHTML=idx.map(i=>card(A[i],i)).join('');
+  $('empty').hidden=idx.length>0;
+  $('ptl').textContent=sel?'Programa de '+sel.split(' ')[0]:'Programa completo, na ordem';
+  $('pct').textContent=idx.length+(idx.length===1?' número':' números');
+  if(sel){
+    const own=actsOf(sel).filter(i=>!A[i].all);
+    who.innerHTML='<h2>'+esc(sel)+'</h2><p>Entra em cena '+(own.length===1?'no número ':'nos números ')+own.map(i=>i+1).join(', ').replace(/, (\d+)$/,' e $1')+', e também na Apoteose com todo o elenco. Fique de olho!</p><button type="button" id="all">Ver programa completo</button>';
+    who.classList.add('show');
+  }else{who.classList.remove('show');who.innerHTML=''}
+  clr.hidden=!sel&&!q.value;
+}
+function pick(n){
+  sel=n;q.value=n||'';sug.hidden=true;
+  render();
+  if(n)document.querySelector('.prog').scrollIntoView({behavior:'smooth'});
+}
+function showSug(){
+  const v=norm(q.value);hi=-1;
+  if(!v){sug.hidden=true;return}
+  const m=names.filter(n=>norm(n).split(' ').some(w=>w.startsWith(v))||norm(n).includes(v)).slice(0,10);
+  sug.innerHTML=m.length?m.map(n=>{const c=actsOf(n).length;return '<li role="option"><button type="button" data-n="'+esc(n)+'">'+esc(n)+'<span>'+c+' números</span></button></li>'}).join(''):'<li class="none">Nenhum aluno encontrado com esse nome.</li>';
+  sug.hidden=false;
+}
+q.addEventListener('input',()=>{if(sel&&q.value!==sel){sel=null;render()}showSug();clr.hidden=!q.value});
+q.addEventListener('keydown',e=>{
+  const bs=[...sug.querySelectorAll('button')];
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!bs.length)return;e.preventDefault();hi=(hi+(e.key==='ArrowDown'?1:-1)+bs.length)%bs.length;bs.forEach((b,i)=>b.classList.toggle('on',i===hi))}
+  else if(e.key==='Enter'){e.preventDefault();const b=bs[hi>=0?hi:0];if(b)pick(b.dataset.n)}
+  else if(e.key==='Escape'){sug.hidden=true}
+});
+sug.addEventListener('click',e=>{const b=e.target.closest('button[data-n]');if(b)pick(b.dataset.n)});
+document.addEventListener('click',e=>{if(!e.target.closest('.fwrap'))sug.hidden=true});
+clr.addEventListener('click',()=>{pick(null);q.focus()});
+road.addEventListener('click',e=>{const b=e.target.closest('button[data-n]');if(b)pick(b.dataset.n===sel?null:b.dataset.n)});
+who.addEventListener('click',e=>{if(e.target.id==='all')pick(null)});
+render();
+}
+</script>
+</body>
+</html>
