@@ -141,6 +141,24 @@ button,input{font:inherit;color:inherit}
 </main>
 
 <style>
+.ficha{padding:34px max(5vw,16px) 40px;border-top:1px solid var(--line)}
+.ficha .in{max-width:760px;margin:0 auto}
+.ficha h2{font-size:30px;color:var(--gold);text-align:center;margin-bottom:18px}
+.ficha dl{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:6px 20px}
+.frow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 18px;padding:13px 0;border-bottom:1px solid var(--line)}
+.frow:last-child{border-bottom:0}
+.frow dt{color:var(--gold);font-weight:800}
+.frow dd{margin:0}
+@media(max-width:600px){.frow{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ficha" id="ficha-tecnica">
+  <div class="in">
+    <h2>Ficha técnica</h2>
+    <dl><div class="frow"><dt>Direção geral</dt><dd>Camila Grandisolli</dd></div><div class="frow"><dt>Coreografias</dt><dd>Camila Grandisolli, Carol Travassos, Raissa Vital e Rany Netto</dd></div><div class="frow"><dt>Seleção e edição de trilha sonora</dt><dd>Camila Grandisolli, Carol Travassos e Paula Rocha</dd></div><div class="frow"><dt>Figurinos e adereços</dt><dd>Camila Grandisolli, Carol Travassos e Roseli Porfírio</dd></div><div class="frow"><dt>Cenografia e decoração</dt><dd>Camila Grandisolli e Letícia Andra</dd></div><div class="frow"><dt>Sonorização</dt><dd>Letícia Andra</dd></div><div class="frow"><dt>Montagem e estrutura aérea</dt><dd>SETUR e SBS</dd></div><div class="frow"><dt>Fotografia e filmagem</dt><dd>Brio Filmes e Douglas Nascimento</dd></div><div class="frow"><dt>Identidade visual e divulgação</dt><dd>Carol Travassos e Paula Rocha</dd></div><div class="frow"><dt>Apoio institucional</dt><dd>Prefeitura Municipal de São Sebastião e demais parceiros</dd></div></dl>
+  </div>
+</section>
+
+<style>
 .thanks{background:var(--bg2);border-top:1px solid var(--line);padding:34px max(5vw,16px) 46px;text-align:center}
 .thanks h2{font-size:30px;color:var(--gold);margin-bottom:6px}
 .thanks>p{color:var(--soft);margin:0 0 18px}
